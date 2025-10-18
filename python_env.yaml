@@ -1,0 +1,17 @@
+name: healthcare-analytics
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python
+  - pip
+  - pip:
+    - torch
+    - torchvision
+    - numpy
+    - pandas
+    - pillow
+    - scikit-learn
+    - mlflow
+    - efficientnet-pytorch
+    - albumentations
